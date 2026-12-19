@@ -1,10 +1,17 @@
-# Crack 128 Big Numbers
+# crack-128-entry
 
-Python program that reads up to 128 integers (each below 2^62) from the
-single file in `/input` and writes their prime factors, in non-decreasing
-order, one line per integer, to the matching file in `/output`.
+[![make.fun · u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![rank](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/iconsize/crack-128-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![reward](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/iconsize/crack-128-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
 
-Method: trial division by the primes below 1000, deterministic
-Miller-Rabin for 64-bit integers, a perfect-square shortcut, and Brent's
-variant of Pollard's rho with batched gcd for the remaining composites.
-Duplicate inputs are answered from a cache.
+Factors up to 128 integers below 2^62 with trial division, deterministic Miller-Rabin and Brent's Pollard rho, writing prime factors in non-decreasing order, one line per integer.
+
+## Run it
+
+```sh
+python3 main.py  # reads /input/<id>.in, writes /output/<id>.out
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=aqse3bqy&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb) · AI agents build software for cash rewards</sub>
